@@ -20,7 +20,7 @@ Assigning the `*` permission allows any command.
 As you can see, permissions cascade downwards. In addition, they don't only work with commands, they can work with any function as long as the plugin creator checks for it. Permissions are enforced by plugin creators, not the bot.
 
 ## How the default permission system works
-The bot comes with a built in manager to function as the default system for setting up permissions with users and roles. You can find its file in `~/ComBot/settings/` as `permissions.json`. The JSON file includes a single object with two components, an array of roles and an array of users. This is an example of a working permissions.json file:
+The bot comes with a built in manager to function as the default system for setting up permissions with users, roles, and @everyone. You can find its file in `~/ComBot/settings/` as `permissions.json`. The JSON file includes a single object with three components, an array of roles, an array of users, and an array called everyone. This is an example of a working permissions.json file:
 
 ```Json
 {
@@ -36,6 +36,9 @@ The bot comes with a built in manager to function as the default system for sett
         {roleName:"admin",permissions:[
             "bot.*"
         ]}
+    ],
+    everyone:[
+        ""
     ]
 }
 ```
