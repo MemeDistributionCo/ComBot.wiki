@@ -20,7 +20,18 @@ You'll need a main class. It doesn't follow any naming convention, but it must i
 #### Important
 **Make sure to include a plugin.txt at the root of your project, and include it when you export your project to a jar.**
 
-It should contain one line: `main:path.to.your.Plugin` and nothing else. This is absolutely required and is how the bot knows where to start.
+The line ComBot 100% needs is `main:path.to.main.PluginClass`. There are other optional lines you can include, such as `author:<your name, however you want it>`, `version:<your plugin version>`, and `info:<line of info>`.
+
+Your final plugin.txt might look something like this:
+```
+main:com.xdest.pltest.MyFirstPlugin
+
+author:xDest#abcd
+
+version:v1.0.0
+
+info: This is my first plugin! I can include info about the plugin here, but only on this line.
+```
 
 # Using the bot
 The bot has a few features built in, like a permissions system and command interface. As permissions are also used by users, I'll include information about them on a different page. 
