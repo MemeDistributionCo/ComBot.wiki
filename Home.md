@@ -41,3 +41,18 @@ ComBot has very few commands built in, but the ones that are felt necessary.
 - Permission required: `bot.perm`
 - Usage: `perm <user/role/everyone> [userId/roleName] <permission>`
 - Description: As of writing, this command isn't yet implemented. The idea behind this command is to make it easier to change permissions for users/roles/everyone.
+
+`plugins`
+- Permission required: `bot.plugins.list`
+- Usage: `plugins`
+- Description: As of writing, this command is implemented but not present in the current release. This command lists all of the current plugins running on ComBot.
+
+`addplugin`
+- Permission required: `bot.plugins.add`
+- Usage: `addplugin` <required file attachment (.jar)>
+- Description: As of writing, this command is implemented but not present in the current release. This command uploads and, if necessary, overwrites, the plugin provided in the command message to the plugins of your bot.
+
+`plinfo`
+- Permission required: `bot.plugins.info`
+- Usage: `plinfo <plugin name>`
+- Description: As of writing, this command is implemented but not Present in the current release. This command gets the info provided in the plugin.txt of a plugin. If not present, you will be notified of so.
