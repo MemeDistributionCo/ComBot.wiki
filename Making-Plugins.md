@@ -11,6 +11,8 @@ With that out of the way, let's start.
 #### Acquire ComBot
 First, you'll need to download some version of ComBot. As ComBot is compiled with the JDA included, this file is all you'll need. 
 
+[ComBot versions](https://memedistributionco.github.io/jars/combot/) (or check the meme dist co website repo)
+
 #### Add ComBot as a lib / dependency
 You'll need to add ComBot to your project in some way, similar to how you need to add JDA to your project to make bots.
 
@@ -46,4 +48,4 @@ ComBot includes a Util class `com.mdc.combot.util.Util` which provides some conv
 ComBot also includes a permission manager, should plugins decide to use it. The built in permission system uses json to assign permissions to users and roles. However, the bot's permission manager can be overwritten by another plugin with `bot.setPermissionManager(PermissionsInstance s)`. If you choose, you can write a plugin which allows the user to assign permissions in an easier way, and override the default system. However, you should not change how the permissions themselves work. Permissions should function in a hierarchical fashion always.
 
 ### Docs
-I try to keep the docs as updated as possible, and you can view them [here](https://memedistributionco.github.io/docs/ComBot/v1.1.0/) 
+I try to keep the docs as updated as possible, and you can view them [here](https://memedistributionco.github.io/docs/ComBot/v1.3.2/) 
