@@ -38,6 +38,8 @@ info: This is my first plugin! I can include info about the plugin here, but onl
 # Using the bot
 The bot has a few features built in, like a permissions system and command interface. As permissions are also used by users, I'll include information about them on a different page. 
 
+### Important: To get the bot instance, call `ComBot.getBot();`
+
 ### Commands
 The `Command` interface allows you to register commands with the Bot. It's simple right now, but I plan to make it easier to use in the future. The `Command` interface contains two methods, `called(ComBot b, MessageReceivedEvent e)` and `getLabel()`. The `getLabel()` method should simply return what you want your command to be called. For instance, a ban command's label would be `"ban"`. The `called(Bot, Evt)` method is called when a user types a command that matches your provided label and functions the same as a message received event normally would. Again, in the future, I plan to add a built in command parser and change the command interface to something which is easier to use.
 
